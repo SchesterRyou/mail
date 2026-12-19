@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Open When You Need Me — For Mita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Beranda"><span>♡</span> a little note for Mita</a>
+    <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+      <span id="musicIcon">♫</span><span id="musicLabel">Play music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span>✿</span> MADE WITH RIAN, JUST FOR MITA <span>✿</span></div>
+      <h1>Open When<br><em>You Need Me</em></h1>
+      <p class="hero-copy">Hai, Mita. Kalau hari ini terasa berat, atau kamu cuma ingin membaca sesuatu yang manis, aku sudah menyiapkan beberapa surat kecil untukmu.</p>
+      <div class="hero-name">for my favorite person <span>♡</span></div>
+      <a class="scroll-link" href="#letters">Pilih suratmu <span>↓</span></a>
+    </section>
+
+    <section class="letters-section" id="letters">
+      <div class="section-heading">
+        <span class="section-kicker">A LETTER FOR EVERY FEELING</span>
+        <h2>Open when you...</h2>
+        <p>Pilih yang paling menggambarkan perasaanmu sekarang.</p>
+      </div>
+
+      <div class="letter-grid">
+        <button class="letter-card" data-letter="sad" type="button">
+          <span class="card-icon">☁️</span><span class="card-title">...feel sad</span>
+          <span class="card-desc">Saat dunia terasa sedikit berat.</span><span class="card-open">Buka surat ↗</span>
+        </button>
+        <button class="letter-card" data-letter="miss" type="button">
+          <span class="card-icon">💌</span><span class="card-title">...miss me</span>
+          <span class="card-desc">Saat ingin merasa dekat denganku.</span><span class="card-open">Buka surat ↗</span>
+        </button>
+        <button class="letter-card" data-letter="happy" type="button">
+          <span class="card-icon">🌷</span><span class="card-title">...feel happy</span>
+          <span class="card-desc">Saat ada hal baik yang ingin dirayakan.</span><span class="card-open">Buka surat ↗</span>
+        </button>
+        <button class="letter-card" data-letter="sleep" type="button">
+          <span class="card-icon">🌙</span><span class="card-title">...can't sleep</span>
+          <span class="card-desc">Untuk menemani malam tenangmu.</span><span class="card-open">Buka surat ↗</span>
+        </button>
+        <button class="letter-card" data-letter="love" type="button">
+          <span class="card-icon">💗</span><span class="card-title">...need some love</span>
+          <span class="card-desc">Pengingat kecil bahwa kamu berharga.</span><span class="card-open">Buka surat ↗</span>
+        </button>
+        <button class="letter-card secret-card" data-letter="secret" type="button">
+          <span class="card-icon">🎀</span><span class="card-title">...want a surprise</span>
+          <span class="card-desc">Ada satu pesan rahasia untukmu.</span><span class="card-open">Buka kejutan ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-flower">✿</div>
+      <p class="closing-small">ONE LAST THING, MITA</p>
+      <h2>Don't forget to be<br><em>kind to yourself.</em></h2>
+      <p class="closing-copy">Kamu nggak harus selalu kuat, nggak harus selalu punya jawaban. Jalani semuanya pelan-pelan, ya. Aku selalu berharap hal-hal baik datang kepadamu.</p>
+      <div class="signature">with love, <span>♡</span></div>
+    </section>
+  </main>
+
+  <footer>made by Rian <span>♥</span> for Mita · always a little reminder</footer>
+
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="letter-paper" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Tutup surat">×</button>
+      <div class="paper-stamp">♡</div>
+      <div class="paper-kicker">A LITTLE LETTER FOR YOU</div>
+      <h2 id="modalTitle">Dear Mita,</h2>
+      <div class="paper-message" id="modalMessage"></div>
+      <div class="paper-sign">always yours in kindness, <strong>♡</strong></div>
+      <button class="back-button" id="backButton" type="button">Simpan pesan ini di hati ♡</button>
+    </article>
+  </div>
+
+  <audio id="backgroundMusic" src="music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
